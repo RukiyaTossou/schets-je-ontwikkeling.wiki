@@ -1,1 +1,1 @@
-Voor deze opdacht moeten we een schets maken met een metafoor. 
+Voor deze opdracht moeten we een schets maken met een metafoor. 
