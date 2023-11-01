@@ -7,7 +7,7 @@ Als eerst heb ik met behulp van de vragen in het document dat we hebben gekregen
 **Praatplaat tijdlijn**
 ![Afbeelding van WhatsApp op 2023-11-01 om 09 58 33_25a5f132](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/e34bb458-4895-4c9d-a328-74d512aefedd)
 Ik heb de tijdlijn in 3 sprints verdeeld.  
-Alles wat boven de lijn staat
+Alles wat boven de lijn staat zijn dingen die ik denk dat goed gaan en wat onder de lijn staan dingen die minder goed gaan en dus mijnvalkuilen zijn.
 Aan het eind van de tijdlijn staat er een doel voor mijzelf
 
 ## schetsen
