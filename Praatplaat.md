@@ -25,7 +25,7 @@ Ik ben dit idee gaan uitwerken door het netter in het groot te tekenen en een pa
 ![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/68db1935-ed78-4891-ac23-10b3ef36da45)
 
 In mijn eind resultaat heb ik er een aantal woorden bij geschreven. 
-De betekenis van mijn schets is dat ik een balans moet zoeken tussen mijn studie en mijn privé leven, als dat goed gaat kan in de finish halen en dat is dus het einde van jaar 1. 
+De betekenis van mijn tekening is dat ik een balans moet zoeken tussen mijn studie en mijn privé leven, als dat goed gaat kan in de finish halen en dat is dus het einde van jaar 1. 
 
 
 
