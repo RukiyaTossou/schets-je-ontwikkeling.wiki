@@ -21,8 +21,8 @@ Ik ben begonnen met het nadenken over een paar metaforen die ik kan gebruiken al
 
 Uit eindelijk heb ik gekozen voor de schets met het poppetje dat zijn balans moet houden op een touw. 
 Ik ben dit idee gaan uitwerken door het netter in het groot te tekenen en een paar details toe te voegen.
- 
-![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/68db1935-ed78-4891-ac23-10b3ef36da45)
+
+![Afbeelding van WhatsApp op 2023-11-01 om 11 08 49_b0aae7a3](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/efd5ee1c-ca49-4317-a33d-905d8d720e85)
 
 In mijn eind resultaat heb ik er een aantal woorden bij geschreven. 
 De betekenis van mijn tekening is dat ik een balans moet zoeken tussen mijn studie en mijn privé leven, als dat goed gaat kan in de finish halen en dat is dus het einde van jaar 1. 
