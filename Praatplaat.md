@@ -5,10 +5,11 @@ Als eerst heb ik met behulp van de vragen in het document dat we hebben gekregen
 ![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/9e51a835-d384-4c7a-9b3e-c30a45f32467)
 
 **Praatplaat tijdlijn**
-![Afbeelding van WhatsApp op 2023-11-01 om 09 58 33_25a5f132](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/e34bb458-4895-4c9d-a328-74d512aefedd)
 Ik heb de tijdlijn in 3 sprints verdeeld.  
-Alles wat boven de lijn staat zijn dingen die ik denk dat goed gaan en wat onder de lijn staan dingen die minder goed gaan en dus mijnvalkuilen zijn.
+Alles wat boven de lijn staat zijn dingen die ik denk dat goed gaan en wat onder de lijn staan dingen die minder goed gaan en zijn dus mijn valkuilen.
 Aan het eind van de tijdlijn staat er een doel voor mijzelf
+
+![Afbeelding van WhatsApp op 2023-11-01 om 09 58 33_25a5f132](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/e34bb458-4895-4c9d-a328-74d512aefedd)
 
 ## schetsen
 Ik ben begonnen met het nadenken over een paar metaforen die ik kan gebruiken als idee. Daarna ben ik begonnen met schetsen.
