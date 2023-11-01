@@ -13,9 +13,12 @@ Aan het eind van de tijdlijn staat er een doel voor mijzelf
 ## schetsen
 Ik ben begonnen met het nadenken over een paar metaforen die ik kan gebruiken als idee. 
 ![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/e391bfd7-93bf-4116-b3fe-21d534a90460)
+
 ![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/9ac9326c-c799-4218-b9fc-941813ae352f)
 ![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/2b170d46-fe81-4eb9-872a-afc9c688ff5f)
 ![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/dbfd86f4-7ee1-4c50-a234-ede5a97ed637)
+Uit eindelijk heb ik gekozen voor de schets met het poppetje dat zijn balans moet houden op een touw. 
+Ik ben dit idee gaan uitwerken door een paar details toe te voegen. 
 
 
 
