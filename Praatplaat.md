@@ -11,5 +11,8 @@ Alles wat boven de lijn staat
 Aan het eind van de tijdlijn staat er een doel voor mijzelf
 
 ## schetsen
-![Afbeelding van WhatsApp op 2023-11-01 om 10 09 09_24d70cb4](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/cbff259b-44f3-4c0f-97f5-1846b823a6ab)
-![Afbeelding van WhatsApp op 2023-11-01 om 10 10 15_6a559615](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/e6629ac5-a09f-41a1-94c6-cd38c1968807)
+![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/e391bfd7-93bf-4116-b3fe-21d534a90460)
+![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/9ac9326c-c799-4218-b9fc-941813ae352f)
+![image](https://github.com/RukiyaTossou/schets-je-ontwikkeling/assets/114156045/2b170d46-fe81-4eb9-872a-afc9c688ff5f)
+
+
